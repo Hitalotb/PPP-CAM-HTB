@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Hítalo Targino — engineering student. Academic portfolio in electronics, signal processing and communication systems.">
-  <title>Hítalo Targino | Academic Portfolio</title>
+  <meta name="description" content="Hítalo Targino Bezerra — double-degree engineering student at UFRN and Toulouse INP – ENSEEIHT. Electronics and communication systems.">
+  <title>Hítalo Targino Bezerra | Academic Portfolio</title>
   <style>
     :root {color-scheme: light; --paper:#fcfcfa; --ink:#202a31; --muted:#59646c; --accent:#265777; --line:#dedfdb; --serif:Georgia,"Times New Roman",serif}
     * {box-sizing:border-box}
@@ -17,12 +17,12 @@
     header {border-bottom:1px solid var(--line)}
     .top {min-height:78px; display:flex; align-items:center; justify-content:space-between; gap:24px}
     .brand {font: bold 20px var(--serif); color:var(--ink); text-decoration:none}
-    nav {display:flex; flex-wrap:wrap; gap:26px}
+    nav {display:flex; flex-wrap:wrap; gap:22px}
     nav a {font-size:14px; color:var(--muted); text-decoration:none}
     nav a:hover {color:var(--accent); text-decoration:underline}
     .layout {display:grid; grid-template-columns:220px minmax(0,1fr); gap:72px; padding-top:72px; padding-bottom:72px; align-items:start}
     aside {position:sticky; top:32px; border-right:1px solid var(--line); padding-right:28px}
-    .profile-name {margin:0 0 6px; font:bold 27px/1.2 var(--serif)}
+    .profile-name {margin:0 0 8px; font:bold 25px/1.2 var(--serif)}
     .role {color:var(--muted); margin:0 0 24px; font-size:15px}
     .profile-links {display:grid; gap:8px; padding-top:20px; border-top:1px solid var(--line); font-size:14px}
     .profile-links a {text-decoration:none}
@@ -45,6 +45,16 @@
     details[open] .toggle {transform:rotate(45deg)}
     .project-body {color:var(--muted); padding-top:16px}
     .project-body p:last-child {margin-bottom:0}
+    .affiliation {font-size:14px; color:var(--muted); line-height:1.55; margin:0 0 18px}
+    .entries {border-top:1px solid var(--line)}
+    .entry {padding:17px 0; border-bottom:1px solid var(--line)}
+    .entry-head {display:flex; justify-content:space-between; gap:20px; align-items:baseline}
+    .entry h3 {font-size:16px; font-weight:650; line-height:1.4; margin:0}
+    .entry time,.entry .date {font-size:13px; white-space:nowrap; color:var(--muted); font-variant-numeric:tabular-nums}
+    .entry p {margin:5px 0 0; color:var(--muted); font-size:15px}
+    .entry .entry-location {font-size:13px; margin-top:3px}
+    .entry ul {margin:9px 0 0; padding-left:20px; color:var(--muted); font-size:15px}
+    .entry li+li {margin-top:5px}
     .skills {margin:0}
     .skills div {display:grid; grid-template-columns:155px 1fr; gap:16px; border-bottom:1px solid var(--line); padding:10px 0}
     dt {font-weight:600}
@@ -62,6 +72,8 @@
       h1 {font-size:36px}
       section+section {margin-top:36px}
       .skills div {grid-template-columns:1fr; gap:3px}
+      .entry-head {flex-direction:column; gap:2px}
+      .profile-links {flex-wrap:wrap}
     }
     @media(prefers-reduced-motion:reduce) {html {scroll-behavior:auto}}
   </style>
@@ -69,10 +81,11 @@
 <body>
   <header>
     <div class="wrap top">
-      <a class="brand" href="#about">Hítalo Targino</a>
+      <a class="brand" href="#about">Hítalo Targino Bezerra</a>
       <nav aria-label="Main navigation">
         <a href="#about">About</a>
-        <a href="#interests">Interests</a>
+        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
         <a href="#projects">Projects</a>
         <a href="#skills">Skills</a>
       </nav>
@@ -80,18 +93,20 @@
   </header>
   <div class="wrap layout">
     <aside aria-label="Profile">
-      <p class="profile-name">Hítalo Targino</p>
-      <p class="role">Engineering student</p>
+      <p class="profile-name">Hítalo Targino Bezerra</p>
+      <p class="role">Double-degree engineering student<br>Electronics &amp; Communication Systems</p>
+      <p class="affiliation">Toulouse INP – ENSEEIHT<br>Universidade Federal do Rio Grande do Norte</p>
       <div class="profile-links">
         <a href="https://github.com/hitalotb">GitHub ↗</a>
+        <a href="https://linkedin.com/in/hitalo-targino-bezerra">LinkedIn ↗</a>
         <a href="#projects">Academic projects →</a>
       </div>
     </aside>
     <main>
       <section id="about">
         <h1>About me</h1>
-        <p class="intro">I am an engineering student interested in electronics, signal processing and communication systems.</p>
-        <p>My academic work combines circuit analysis, simulation and experimental validation, with an emphasis on understanding how electronic systems behave in practice.</p>
+        <p class="intro">I am a double-degree engineering student at Universidade Federal do Rio Grande do Norte (UFRN) and Toulouse INP – ENSEEIHT, specializing in electrical and electronic engineering, with a focus on communication systems.</p>
+        <p>My background combines electronic circuit design, simulation and experimental validation with practical experience in SCADA supervision, instrumentation, telemetry and technical documentation at CAERN, a water and sanitation utility in Brazil.</p>
       </section>
       <section id="interests">
         <h2>Academic interests</h2>
@@ -99,8 +114,53 @@
           <li>Analog electronics</li><li>Signal processing</li><li>Communication systems</li><li>Electronic instrumentation</li>
         </ul>
       </section>
+      <section id="education">
+        <h2>Education</h2>
+        <div class="entries">
+          <article class="entry">
+            <div class="entry-head"><h3>Toulouse INP – ENSEEIHT</h3><span class="date">2026–2028 (expected)</span></div>
+            <p>Double-degree mobility in Electronic Engineering, Communication Systems track</p>
+            <p class="entry-location">Toulouse, France</p>
+          </article>
+          <article class="entry">
+            <div class="entry-head"><h3>Universidade Federal do Rio Grande do Norte (UFRN)</h3><span class="date">2022–2028 (expected)</span></div>
+            <p>Engineering degree program in Electrical Engineering</p>
+            <p class="entry-location">Natal, Brazil</p>
+          </article>
+          <article class="entry">
+            <div class="entry-head"><h3>Instituto Federal do Rio Grande do Norte (IFRN)</h3><span class="date">2018–2022</span></div>
+            <p>Technical diploma in Biofuels, integrated with secondary education</p>
+            <p class="entry-location">Apodi, Brazil</p>
+          </article>
+        </div>
+      </section>
+      <section id="experience">
+        <h2>Professional &amp; academic experience</h2>
+        <div class="entries">
+          <article class="entry">
+            <div class="entry-head"><h3>CAERN – Water and Sanitation Company</h3><span class="date">2024–2026</span></div>
+            <p>Electrical Engineering Intern · Instrumentation, Automation and Loss Reduction Center</p>
+            <ul>
+              <li>Assisted with sizing, installing, configuring and maintaining instrumentation and telemetry equipment.</li>
+              <li>Developed standard operating procedures and supported SCADA-LTS project routines, variable configuration and graphical interfaces.</li>
+              <li>Prepared monthly water production reports for the Natal supply system.</li>
+            </ul>
+          </article>
+          <article class="entry">
+            <div class="entry-head"><h3>PETee UFRN – Electrical Engineering Tutorial Education Program</h3><span class="date">2024–2025</span></div>
+            <ul>
+              <li>Director of communication and marketing.</li>
+              <li>Academic tutor in Signals and Linear Systems and Classical Mechanics.</li>
+            </ul>
+          </article>
+          <article class="entry">
+            <div class="entry-head"><h3>UFRN Robotics Laboratory</h3><span class="date">2023</span></div>
+            <p>Volunteer with the POTI robotic football project, focused on 3D printer maintenance.</p>
+          </article>
+        </div>
+      </section>
       <section id="projects">
-        <h2>Selected projects</h2>
+        <h2>Research &amp; selected projects</h2>
         <div class="projects">
           <details>
             <summary><span><span class="project-title">Optical FM Communication System</span><span class="project-meta">Analog electronics · FM modulation · PLL</span></span><span class="toggle" aria-hidden="true">+</span></summary>
@@ -114,20 +174,35 @@
             <summary><span><span class="project-title">Switched-Capacitor Filter Design</span><span class="project-meta">MATLAB · Anti-aliasing · Signal processing</span></span><span class="toggle" aria-hidden="true">+</span></summary>
             <div class="project-body"><p>Study of switched-capacitor integrators and filter-chain frequency responses using numerical analysis in MATLAB.</p></div>
           </details>
+          <details>
+            <summary><span><span class="project-title">Biogas Production and Use in Northeastern Brazil</span><span class="project-meta">IFRN · Final project (TCC) · 2022</span></span><span class="toggle" aria-hidden="true">+</span></summary>
+            <div class="project-body"><p>Analysis of the potential of pig farming in northeastern Brazil for the production and use of biogas.</p></div>
+          </details>
         </div>
       </section>
       <section id="skills">
         <h2>Technical skills</h2>
         <dl class="skills">
-          <div><dt>Analysis</dt><dd>Circuit analysis, frequency response, signal processing</dd></div>
-          <div><dt>Tools</dt><dd>MATLAB, LaTeX</dd></div>
-          <div><dt>Lab</dt><dd>Oscilloscope, function generator, experimental measurements</dd></div>
+          <div><dt>Programming</dt><dd>Python, C, C++, MATLAB, VHDL</dd></div>
+          <div><dt>Electronics &amp; design</dt><dd>LTspice, PSIM, Quartus Prime, AutoCAD</dd></div>
+          <div><dt>Automation</dt><dd>SCADA-LTS, instrumentation and telemetry</dd></div>
+          <div><dt>Data &amp; documentation</dt><dd>Google Colab, Microsoft Excel, LaTeX</dd></div>
+          <div><dt>Laboratory</dt><dd>Oscilloscope, function generator, circuit measurements and characterization</dd></div>
+        </dl>
+      </section>
+      <section id="languages">
+        <h2>Languages</h2>
+        <dl class="skills">
+          <div><dt>Portuguese</dt><dd>Native</dd></div>
+          <div><dt>English</dt><dd>Advanced</dd></div>
+          <div><dt>French</dt><dd>TCF TP B2 · DELF B1</dd></div>
+          <div><dt>Spanish</dt><dd>Intermediate</dd></div>
         </dl>
       </section>
     </main>
   </div>
   <footer>
-    <div class="wrap bottom"><span>© Hítalo Targino</span><a href="#about">Back to top ↑</a></div>
+    <div class="wrap bottom"><span>© Hítalo Targino Bezerra</span><a href="#about">Back to top ↑</a></div>
   </footer>
 </body>
 </html>
