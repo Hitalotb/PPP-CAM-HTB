@@ -119,6 +119,20 @@
     h2 {border-left:3px solid var(--teal); padding-left:12px}
     .entry h3,.outreach h4,dt {color:var(--navy)}
     @media(max-width:760px) {.profile-links {align-items:center} h2 {padding-left:10px}}
+  
+    /* Soft section backgrounds for a clear reading hierarchy. */
+    main > section {margin-inline:-24px; padding:25px 24px 30px; background:#eef2f5}
+    main > section + section {margin-top:18px}
+    #about {background:#eaf1f7}
+    #interests {background:#f5f0e7}
+    #education {background:#eff2f5}
+    #mobility {background:#eaf1f7}
+    #experience {background:#f5f0e7}
+    #projects {background:#eaf1f7}
+    #skills {background:#eff2f5}
+    #languages {background:#f5f0e7}
+    #personal {background:#eaf1f7}
+    @media(max-width:760px) {main > section {margin-inline:-12px; padding:21px 12px 25px} main > section + section {margin-top:14px}}
   </style>
   <script defer src="./experience-gallery.js"></script>
   <script defer src="./academic-gallery.js"></script>
