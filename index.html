@@ -136,6 +136,16 @@
     #languages {--section-bg:#ffffff}
     #personal {--section-bg:#eceef0}
     @media(max-width:760px) { .layout {gap:0; padding-top:0; padding-bottom:0} aside {margin-top:32px; margin-bottom:0} main > section {padding:34px 0 38px} }
+  
+    /* Neutral header and single-line full name. */
+    header {background:#ffffff; border-bottom:1px solid var(--line)}
+    .brand {color:var(--ink); white-space:nowrap}
+    .brand:hover,nav a:hover {color:var(--ink)}
+    nav a {color:var(--muted)}
+    header a:focus-visible {outline-color:var(--accent)}
+    .profile-name {font-size:20px; white-space:nowrap}
+    @media(min-width:761px) {.layout {grid-template-columns:276px minmax(0,1fr); gap:42px}}
+    @media(max-width:375px) {.profile-name {font-size:clamp(16px,5vw,20px)}}
   </style>
   <script defer src="./experience-gallery.js"></script>
   <script defer src="./academic-gallery.js"></script>
