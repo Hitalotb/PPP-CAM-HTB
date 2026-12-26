@@ -146,6 +146,18 @@
     .profile-name {font-size:20px; white-space:nowrap}
     @media(min-width:761px) {.layout {grid-template-columns:276px minmax(0,1fr); gap:42px}}
     @media(max-width:375px) {.profile-name {font-size:clamp(16px,5vw,20px)}}
+  
+    /* Keep section bands on the content side and both navigation areas visible. */
+    header {position:sticky; top:0; z-index:20; background:#ffffff}
+    html {scroll-padding-top:80px}
+    @media(min-width:761px) {
+      main {position:relative}
+      main > section {clip-path:inset(0 -100vmax 0 -42px)}
+      main::before {content:""; position:absolute; top:0; bottom:0; left:-42px; width:1px; background:var(--line); z-index:1; pointer-events:none}
+      aside {top:104px; border-right-color:transparent}
+    }
+    @media(max-width:760px) {html {scroll-padding-top:112px}}
+    @media(max-width:480px) {html {scroll-padding-top:146px}}
   </style>
   <script defer src="./experience-gallery.js"></script>
   <script defer src="./academic-gallery.js"></script>
