@@ -112,8 +112,9 @@
     nav a:hover {color:#ffffff}
     header a:focus-visible {outline-color:#a7e8d9}
     .profile-name {color:var(--navy)}
-    #cv-download {display:inline-flex; align-items:center; width:fit-content; padding:8px 15px; color:#ffffff; background:var(--accent); border-radius:999px; font-weight:600}
-    #cv-download:hover {color:#ffffff; background:#12595e}
+    #cv-download, #ppp-download {display:inline-flex; align-items:center; width:fit-content; padding:8px 15px; color:#ffffff; background:var(--accent); border-radius:999px; font-weight:600}
+    .profile-documents {display:grid; gap:8px; justify-items:start}
+    #cv-download:hover, #ppp-download:hover {color:#ffffff; background:#12595e}
     h1,h2 {color:var(--navy)}
     h1::after {content:""; display:block; width:54px; height:3px; border-radius:2px; background:var(--teal); margin-top:14px}
     h2 {border-left:3px solid var(--teal); padding-left:12px}
@@ -183,6 +184,7 @@
   <script defer src="./experience-gallery.js"></script>
   <script defer src="./academic-gallery.js"></script>
   <script defer src="./cv-download.js"></script>
+  <script defer src="./ppp-download.js"></script>
   <script defer src="./personal-gallery.js"></script>
 </head>
 <body>
@@ -207,7 +209,10 @@
       <p class="role">Double-degree engineering student<br>Electronics &amp; Communication Systems</p>
       <p class="affiliation">Toulouse INP – ENSEEIHT<br>Universidade Federal do Rio Grande do Norte</p>
       <div class="profile-links">
-        <a id="cv-download" href="#" download="Hitalo_Targino_CV_FR.pdf" title="Download my curriculum vitae in French (PDF)">CV (PDF) ↓</a>
+        <div class="profile-documents">
+          <a id="cv-download" href="#" download="Hitalo_Targino_CV_FR.pdf" title="Download my curriculum vitae in French (PDF)">CV (PDF) ↓</a>
+          <a id="ppp-download" href="#" target="_blank" rel="noopener" title="Open my Personal &amp; Professional Project presentation (PDF)">PPP (PDF) ↗</a>
+        </div>
         <a href="https://linkedin.com/in/hitalo-targino-bezerra">LinkedIn ↗</a>
         <a href="#projects">Academic projects →</a>
       </div>
