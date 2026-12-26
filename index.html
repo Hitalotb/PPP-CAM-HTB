@@ -120,19 +120,22 @@
     .entry h3,.outreach h4,dt {color:var(--navy)}
     @media(max-width:760px) {.profile-links {align-items:center} h2 {padding-left:10px}}
   
-    /* Soft section backgrounds for a clear reading hierarchy. */
-    main > section {margin-inline:-24px; padding:25px 24px 30px; background:#eef2f5}
-    main > section + section {margin-top:18px}
-    #about {background:#eaf1f7}
-    #interests {background:#f5f0e7}
-    #education {background:#eff2f5}
-    #mobility {background:#eaf1f7}
-    #experience {background:#f5f0e7}
-    #projects {background:#eaf1f7}
-    #skills {background:#eff2f5}
-    #languages {background:#f5f0e7}
-    #personal {background:#eaf1f7}
-    @media(max-width:760px) {main > section {margin-inline:-12px; padding:21px 12px 25px} main > section + section {margin-top:14px}}
+    /* Continuous full-viewport section bands, without cards or gutters. */
+    :root {--paper:#ffffff; --line:#d7d9dc}
+    .layout {padding-top:0; padding-bottom:0}
+    aside {z-index:2; margin-top:48px; margin-bottom:48px}
+    main > section {--section-bg:#ffffff; margin:0; padding:46px 0 50px; background:var(--section-bg); box-shadow:0 0 0 100vmax var(--section-bg); clip-path:inset(0 -100vmax)}
+    main > section + section {margin-top:0}
+    #about {--section-bg:#e9eaec}
+    #interests {--section-bg:#ffffff}
+    #education {--section-bg:#f0f1f2}
+    #mobility {--section-bg:#ffffff}
+    #experience {--section-bg:#e9eaec}
+    #projects {--section-bg:#ffffff}
+    #skills {--section-bg:#f3f3f4}
+    #languages {--section-bg:#ffffff}
+    #personal {--section-bg:#eceef0}
+    @media(max-width:760px) { .layout {gap:0; padding-top:0; padding-bottom:0} aside {margin-top:32px; margin-bottom:0} main > section {padding:34px 0 38px} }
   </style>
   <script defer src="./experience-gallery.js"></script>
   <script defer src="./academic-gallery.js"></script>
