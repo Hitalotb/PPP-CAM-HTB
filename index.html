@@ -103,31 +103,22 @@
       .mobility-group-photo {max-width:640px}
       .personal-photo {max-width:320px}
   
-    /* Colour palette: deep blue, teal and soft sea-glass. */
-    :root {--paper:#f9fbfa; --ink:#23343e; --muted:#4b6069; --accent:#176c70; --line:#d5e2e1; --navy:#173e55; --sea:#e9f4f1; --teal:#288b83}
+    /* Restrained colour accents: header, headings and CV link. */
+    :root {--accent:#176c70; --navy:#173e55; --teal:#288b83}
     header {background:linear-gradient(105deg,#15364f 0%,#1d535c 100%); border-bottom:3px solid #399c92}
     .brand {color:#ffffff}
     .brand:hover {color:#d9f3ee}
     nav a {color:#e2f0ef}
     nav a:hover {color:#ffffff}
     header a:focus-visible {outline-color:#a7e8d9}
-    aside {background:var(--sea); border:1px solid #cfe2df; border-radius:10px; padding:22px 18px 24px}
-    .profile-photo {border-color:#bdd7d3}
-    .profile-name {color:var(--navy); font-size:22px}
-    .profile-links {border-top-color:#c5dcd7}
-    #cv-download {display:inline-flex; align-items:center; width:fit-content; padding:7px 12px; color:#ffffff; background:var(--accent); border-radius:5px; font-weight:600}
+    .profile-name {color:var(--navy)}
+    #cv-download {display:inline-flex; align-items:center; width:fit-content; padding:8px 15px; color:#ffffff; background:var(--accent); border-radius:999px; font-weight:600}
     #cv-download:hover {color:#ffffff; background:#12595e}
     h1,h2 {color:var(--navy)}
     h1::after {content:""; display:block; width:54px; height:3px; border-radius:2px; background:var(--teal); margin-top:14px}
     h2 {border-left:3px solid var(--teal); padding-left:12px}
     .entry h3,.outreach h4,dt {color:var(--navy)}
-    .interests {gap:8px}
-    .interests li {color:var(--accent); background:#eaf4f2; border:1px solid #d5e7e4; border-radius:4px; padding:4px 10px; font-size:14px}
-    .interests li::before {content:none}
-    .project-title,.toggle {color:var(--accent)}
-    .photo-caption {color:#4b646c}
-    footer {background:#e8f1f0; border-top-color:#d1e2df}
-    @media(max-width:760px) {aside {border:1px solid #cfe2df; padding:20px; border-radius:10px} .profile-links {align-items:center; column-gap:18px} h2 {padding-left:10px}}
+    @media(max-width:760px) {.profile-links {align-items:center} h2 {padding-left:10px}}
   </style>
   <script defer src="./experience-gallery.js"></script>
   <script defer src="./academic-gallery.js"></script>
